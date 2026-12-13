@@ -619,7 +619,7 @@ flag_date,norad,name,alt_at_flag,decay_kmday_at_flag,tier,status,reentry_date,le
 2026-08-01,45361,SL-1301,294.9,1.19,amber,reentered,2026-09-01,31
 2026-08-01,45367,SL-1273,381.2,0.22,amber,open,,
 2026-08-01,45369,SL-1277,357.9,0.38,amber,reentered,2026-12-09,130
-2026-08-01,45375,SL-1302,357.9,0.36,amber,open,,
+2026-08-01,45375,SL-1302,357.9,0.36,amber,reentered,2026-12-13,134
 2026-08-01,45376,SL-1304,370.4,0.27,amber,open,,
 2026-08-01,45377,SL-1305,340.1,0.54,amber,reentered,2026-10-21,81
 2026-08-01,45379,SL-1319,312.7,0.69,amber,reentered,2026-09-20,50
@@ -1408,7 +1408,7 @@ flag_date,norad,name,alt_at_flag,decay_kmday_at_flag,tier,status,reentry_date,le
 2026-10-28,55942,SL-5917,457.0,-0.22,red,open,,
 2026-10-28,56768,SL-6198,465.4,7.02,red,open,,
 2026-10-28,56787,SL-6326,468.0,0.55,red,open,,
-2026-10-28,57921,SL-30492,414.5,8.19,red,open,,
+2026-10-28,57921,SL-30492,414.5,8.19,red,reentered,2026-12-13,46
 2026-10-28,64798,SL-34649,484.3,0.42,red,open,,
 2026-10-28,64802,SL-34658,484.3,0.44,red,open,,
 2026-10-28,64809,SL-34675,484.4,0.45,red,open,,
